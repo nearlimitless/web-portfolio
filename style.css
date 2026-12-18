@@ -1,11 +1,84 @@
-    body {
-      background-color: #12151c;
-      background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-      background-size: 32px 32px;
-      min-height: 100vh;
+body {
+    background-color: #0b0d12;
+
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px
+        ),
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(168, 85, 247, 0.15),
+            transparent 70%
+        ),
+        linear-gradient(
+            #12151c 0%,
+            #0b0d12 100%
+        );
+
+    background-size:
+        32px 32px,
+        32px 32px,
+        150% 150%,
+        100% 100%;
+
+    background-position:
+        0 0,
+        0 0,
+        50% 0%,
+        0 0;
+
+    background-repeat:
+        repeat,
+        repeat,
+        no-repeat,
+        no-repeat;
+
+    animation: gradientMove 15s ease-in-out infinite alternate;
+}
+
+/* =========================================
+   GRADIENT ANIMATION
+========================================= */
+
+@keyframes gradientMove {
+    0% {
+        background-position:
+            0 0,
+            0 0,
+            0% 0%,
+            0 0;
     }
+
+    50% {
+        background-position:
+            0 0,
+            0 0,
+            100% 50%,
+            0 0;
+    }
+
+    100% {
+        background-position:
+            0 0,
+            0 0,
+            50% 100%,
+            0 0;
+    }
+}
+
+/* Accessibility: Reduce animation when requested */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+}
 
     .quote-box {
       position: relative;
