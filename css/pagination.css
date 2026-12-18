@@ -1,0 +1,212 @@
+/* =========================================
+   PAGINATION CONTAINER
+========================================= */
+
+#illustrations-pagination {
+    width: 100%;
+}
+
+
+/* Hide pagination when unnecessary */
+#illustrations-pagination[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   PAGINATION BUTTONS
+========================================= */
+
+.pagination-btn {
+    min-width: 36px;
+    height: 36px;
+
+    padding: 0 10px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(22, 26, 35, 0.8);
+
+    border: 1px solid rgba(100, 116, 139, 0.5);
+
+    border-radius: 0;
+
+    color: #94a3b8;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+
+/* =========================================
+   PAGINATION HOVER
+========================================= */
+
+.pagination-btn:hover:not(:disabled) {
+    background: rgba(168, 85, 247, 0.1);
+
+    border-color: #a855f7;
+
+    color: #c084fc;
+}
+
+
+/* =========================================
+   ACTIVE PAGE
+========================================= */
+
+.pagination-btn.active {
+    background: rgba(168, 85, 247, 0.15);
+
+    border-color: #a855f7;
+
+    color: #c084fc;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   DISABLED BUTTONS
+========================================= */
+
+.pagination-btn:disabled {
+    opacity: 0.3;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   KEYBOARD FOCUS
+========================================= */
+
+.pagination-btn:focus-visible {
+    outline: 2px solid #c084fc;
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   HIDDEN ILLUSTRATION CARDS
+========================================= */
+
+#illustrations-grid > .pagination-hidden {
+    display: none;
+}
+
+
+/* =========================================
+   RESPONSIVE PAGINATION
+========================================= */
+
+@media (max-width: 640px) {
+
+    .pagination-btn {
+        min-width: 32px;
+        height: 32px;
+
+        padding: 0 8px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagination-btn {
+        transition: none;
+    }
+
+}
+/* =========================================
+   VIDEO EDITING PAGINATION
+========================================= */
+
+/* Pagination Container */
+#video-editing-pagination {
+    width: 100%;
+}
+
+/* Hide Pagination When Unnecessary */
+#video-editing-pagination[hidden] {
+    display: none;
+}
+
+/* Hide Inactive Video Cards */
+#video-editing-grid > .pagination-hidden {
+    display: none;
+}
+
+/* =========================================
+   GAME DEVELOPMENT PAGINATION
+========================================= */
+
+/* Pagination Container */
+#game-development-pagination {
+    width: 100%;
+}
+
+/* Hide Pagination When Unnecessary */
+#game-development-pagination[hidden] {
+    display: none;
+}
+
+/* Hide Inactive Game Project Cards */
+#game-development-grid > .pagination-hidden {
+    display: none;
+}
+
+/* =========================================
+   WEBSITE DESIGNS PAGINATION
+========================================= */
+
+/* Pagination Container */
+#website-designs-pagination {
+    width: 100%;
+}
+
+/* Hide Pagination When Unnecessary */
+#website-designs-pagination[hidden] {
+    display: none;
+}
+
+/* Hide Inactive Website Design Cards */
+#website-designs-grid > .pagination-hidden {
+    display: none;
+}
+
+/* =========================================
+   CERTIFICATIONS PAGINATION
+========================================= */
+
+/* Pagination Container */
+#certifications-pagination {
+    width: 100%;
+}
+
+/* Hide Pagination When Unnecessary */
+#certifications-pagination[hidden] {
+    display: none;
+}
+
+/* Hide Inactive Certificate Cards */
+#certifications-grid > .pagination-hidden {
+    display: none;
+}

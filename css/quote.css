@@ -1,0 +1,32 @@
+/* =========================================
+   QUOTATION BOX
+========================================= */
+
+.quote-box {
+    position: relative;
+
+    border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+
+/* =========================================
+   QUOTATION SYMBOL
+========================================= */
+
+.quote-symbol {
+    position: absolute;
+
+    top: -14px;
+    left: 14px;
+
+    padding: 0 6px;
+
+    background-color: #12151c;
+
+    color: #94a3b8;
+
+    font-size: 28px;
+    line-height: 1;
+
+    font-family: serif;
+}

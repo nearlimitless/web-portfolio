@@ -1,17 +1,12 @@
+/* =========================================
+   ANIMATED BACKGROUND
+========================================= */
+
 body {
     background-color: #0b0d12;
 
     background-image:
-        linear-gradient(
-            to right,
-            rgba(255, 255, 255, 0.035) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            to bottom,
-            rgba(255, 255, 255, 0.035) 1px,
-            transparent 1px
-        ),
+        
         radial-gradient(
             ellipse at 50% 0%,
             rgba(168, 85, 247, 0.15),
@@ -22,11 +17,6 @@ body {
             #0b0d12 100%
         );
 
-    background-size:
-        32px 32px,
-        32px 32px,
-        150% 150%,
-        100% 100%;
 
     background-position:
         0 0,
@@ -43,11 +33,13 @@ body {
     animation: gradientMove 15s ease-in-out infinite alternate;
 }
 
+
 /* =========================================
    GRADIENT ANIMATION
 ========================================= */
 
 @keyframes gradientMove {
+
     0% {
         background-position:
             0 0,
@@ -71,27 +63,18 @@ body {
             50% 100%,
             0 0;
     }
+
 }
 
-/* Accessibility: Reduce animation when requested */
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
+
     body {
         animation: none;
     }
-}
 
-    .quote-box {
-      position: relative;
-      border: 1px solid rgba(148, 163, 184, 0.28);
-    }
-    .quote-symbol {
-      position: absolute;
-      top: -14px;
-      left: 14px;
-      padding: 0 6px;
-      background-color: #12151c;
-      color: #94a3b8;
-      font-size: 28px;
-      line-height: 1;
-      font-family: serif;
-    }
+}
