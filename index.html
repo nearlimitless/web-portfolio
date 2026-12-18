@@ -1,0 +1,387 @@
+<!DOCTYPE html><html lang="en">
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>&lt; Near &gt; - Portfolio</title>
+    <!-- Tailwind CSS CDN with forms and container queries plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts: JetBrains Mono -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+    <!-- Tailwind Configuration -->
+        <!-- Import CSS -->
+    <link rel="stylesheet" href="style.css">
+
+        <!-- Import JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body class="font-mono text-slate-200 antialiased selection:bg-purple-900 selection:text-white min-h-screen relative overflow-x-hidden" data-new-gr-c-s-check-loaded="14.1175.0" data-gr-ext-installed="">
+    <!-- BEGIN: Sidebar -->
+    <!-- Left persistent vertical sidebar with social icons and decorative line -->
+    <aside class="fixed left-0 top-0 w-20 h-screen flex flex-col items-center z-20 pointer-events-none" data-purpose="sidebar-socials">
+    <!-- Top line running from top edge to the social icons -->
+        <div class="w-[1px] h-[155px] bg-slate-600/50"></div>
+        <!-- Social links container -->
+        <div class="flex flex-col items-center space-y-4 py-3 pointer-events-auto text-slate-400">
+            <!-- GitHub Icon -->
+            <a aria-label="GitHub Profile" class="hover:text-purple-400 transition-colors duration-150" href="#github">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+            </svg>
+            </a>
+            <!-- LinkedIn Icon -->
+            <a aria-label="LinkedIn Profile" class="hover:text-purple-400 transition-colors duration-150" href="#linkedin">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+            </svg>
+            </a>
+            <!-- Discord Icon -->
+            <a aria-label="Discord Profile" class="hover:text-purple-400 transition-colors duration-150" href="#discord">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path>
+            </svg>
+            </a>
+            <!-- Vertical Ellipsis -->
+            <span class="text-slate-500 font-bold tracking-tighter text-sm select-none pt-0.5">...</span>
+        </div>
+    </aside>
+    <!-- END: Sidebar -->
+    <!-- BEGIN: MainContentWrapper -->
+    <div class="min-h-screen flex flex-col pl-20 sm:pl-28 pr-6 sm:pr-14 pt-8 pb-16">
+        <!-- BEGIN: TopHeaderNavigation -->
+        <header class="w-full flex items-center justify-between pb-12" data-purpose="top-navigation">
+            <!-- Logo / Monogram -->
+            <a class="text-sm tracking-wide text-slate-300 hover:text-white font-mono font-medium" href="#">
+                    &lt; Near &gt;
+            </a>
+            <!-- Primary Navigation Links -->
+            <nav class="flex items-center space-x-6 sm:space-x-8 text-xs font-mono text-slate-400" data-purpose="primary-navigation">
+                <a class="hover:text-slate-200 transition-colors duration-150" href="#home">home</a>
+                <a class="hover:text-slate-200 transition-colors duration-150" href="#about">about</a>
+                <a class="hover:text-slate-200 transition-colors duration-150" href="#projects">work</a>
+                <a class="hover:text-slate-200 transition-colors duration-150" href="#contacts">contacts</a>
+            </nav>
+        </header>
+        <!-- END: TopHeaderNavigation -->
+        <!-- BEGIN: HeroSection -->
+        <main class="flex-1 flex flex-col justify-start pt-16 sm:pt-20" data-purpose="hero-content">
+        <!-- Monospace Code Header -->
+        <h1 class="text-sm font-semibold text-slate-200 mb-6 font-mono tracking-wide">
+                // Near
+        </h1>
+        <!-- Developer & Creator Title with Syntax Highlighting -->
+        <p class="text-xs sm:text-sm font-mono text-slate-300 leading-relaxed tracking-normal max-w-2xl mb-8">
+            <span class="text-slate-100 font-medium">is a</span>
+            <span class="text-purple-400 font-medium">multimedia artist</span>,
+                    <span class="text-purple-400 font-medium">video editor</span>,
+                    <span class="text-slate-100 font-medium">and an aspiring</span>
+            <span class="text-purple-400 font-medium">developer</span>.
+        </p>
+        <!-- Quotation Card -->
+        <div class="mb-14 max-w-[340px]">
+            <div class="quote-box pt-6 pb-5 px-6 rounded-none">
+                <!-- Quotation mark icon embedded on the border -->
+                <span class="quote-symbol select-none">“</span>
+                <p class="text-[11px] text-slate-300 font-mono tracking-tight leading-relaxed">
+                            The world is cruel, but also beautiful.
+                </p>
+            </div>
+        </div>
+        <!-- Action / Exploration Links -->
+        <div class="flex items-center space-x-6 text-[11px] font-mono text-slate-400" data-purpose="action-links">
+            <a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#projects">
+                    view projects
+            </a>
+            <a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#contacts">
+                    contact me
+            </a>
+            <a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#contacts">
+                    view resume
+            </a>
+            <a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#contacts">
+                    view cv
+            </a>
+        </div>
+        </main>
+                <section class="mt-24 sm:mt-32 w-full" data-purpose="projects">
+
+            <h2 class="text-sm font-semibold text-slate-200 mb-8 font-mono tracking-wide">
+                // projects
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Project 01 -->
+                <a href="#project-01" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>01</span>
+                        <span>web / glsl</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            audio_reactive_canvas
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            [three.js] [glsl]
+                        </span>
+                    </div>
+
+                </a>
+
+                <!-- Project 02 -->
+                <a href="#project-02" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>02</span>
+                        <span>cli / tool</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            ffmpeg_batch_cutter
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            [python] [ffmpeg]
+                        </span>
+                    </div>
+
+                </a>
+
+                <!-- Project 03 -->
+                <a href="#project-03" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>03</span>
+                        <span>ui / portfolio</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            near_terminal_v1
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            [html] [tailwind]
+                        </span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+        
+        <!-- BEGIN: Featured Videos Section -->
+        <section class="mt-24 sm:mt-32 w-full" data-purpose="featured-videos">
+
+            <!-- Section Title -->
+            <h2 class="text-sm font-semibold text-slate-200 mb-8 font-mono tracking-wide">
+                // video_editing
+            </h2>
+
+            <!-- Video Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- Video 01 -->
+                <div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>01</span>
+                        <span>02:14</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            amv_01_eclipse.mp4
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Video 02 -->
+                <div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>02</span>
+                        <span>01:48</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            vfx_glitch_study.mov
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Video 03 -->
+                <div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>03</span>
+                        <span>03:05</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            cyberpunk_edit_v2.mp4
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+            <!-- END: Video Grid -->
+
+        </section>
+        <section class="mt-24 sm:mt-32 w-full" data-purpose="certificates">
+
+            <h2 class="text-sm font-semibold text-slate-200 mb-8 font-mono tracking-wide">
+                // list_of_certificates
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Certificate 01 -->
+                <a href="#verify-01" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>01</span>
+                        <span>2024</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            Full-Stack Web Development
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            freeCodeCamp
+                        </span>
+                    </div>
+
+                </a>
+
+                <!-- Certificate 02 -->
+                <a href="#verify-02" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>02</span>
+                        <span>2024</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            Motion Graphics &amp; VFX
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            School of Motion
+                        </span>
+                    </div>
+
+                </a>
+
+                <!-- Certificate 03 -->
+                <a href="#verify-03" class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden">
+
+                    <div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500">
+                        <span>03</span>
+                        <span>2023</span>
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200">
+                            <svg class="w-4 h-4 text-slate-300 group-hover:text-purple-300 fill-current transition-colors duration-200" viewBox="0 0 24 24">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">
+                            CS50: Intro to Computer Science
+                        </span>
+                        <span class="text-[10px] font-mono text-slate-500 shrink-0">
+                            HarvardX
+                        </span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- END: Featured Videos Section -->
+        <!-- END: HeroSection -->
+    </div>
+    <!-- END: MainContentWrapper -->
+
+
+    </body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></html>
+   
