@@ -17,3 +17,63 @@ body {
     font-family: "JetBrains Mono", monospace;
     color: #e2e8f0;
 }
+
+    #imageModal::backdrop {
+        background: rgba(23, 19, 29, 0.85);
+
+    }
+
+/* ==================================
+   PIXELATED WIND ANIMATION
+================================== */
+
+@keyframes pixel-wind-blow {
+    0% {
+        transform: translate3d(-15vw, 0, 0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: var(--wind-opacity, 0.3);
+    }
+
+    50% {
+        transform: translate3d(50vw, var(--wind-drift, 8px), 0);
+        opacity: var(--wind-opacity, 0.3);
+    }
+
+    90% {
+        opacity: var(--wind-opacity, 0.3);
+    }
+
+    100% {
+        transform: translate3d(
+            115vw,
+            calc(var(--wind-drift, 8px) * 1.5),
+            0
+        );
+        opacity: 0;
+    }
+}
+
+/* Wind Particles */
+.pixel-wind-item {
+    position: absolute;
+    left: 0;
+    border-radius: 0;
+    image-rendering: pixelated;
+
+    will-change: transform, opacity;
+
+    animation-name: pixel-wind-blow;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .pixel-wind-item {
+        animation: none !important;
+        display: none;
+    }
+}
