@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>&lt; Near &gt; - Portfolio</title>
+<!-- Tailwind CSS CDN with forms and container queries plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            primaryDark: '#12151c',
+            gridBorder: '#1c212b',
+            accentPurple: '#c084fc',
+            accentViolet: '#a855f7',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles: Grid Background and Quote Box -->
+<style data-purpose="background-grid">
+    body {
+      background-color: #12151c;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      min-height: 100vh;
+    }
+  </style>
+<style data-purpose="quote-box-layout">
+    /* Custom decorative quotation frame with quote symbol overlapping the top border */
+    .quote-box {
+      position: relative;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+    }
+    .quote-symbol {
+      position: absolute;
+      top: -14px;
+      left: 14px;
+      padding: 0 6px;
+      background-color: #12151c;
+      color: #94a3b8;
+      font-size: 28px;
+      line-height: 1;
+      font-family: serif;
+    }
+  </style>
+</head>
+<body class="font-mono text-slate-200 antialiased selection:bg-purple-900 selection:text-white min-h-screen relative overflow-x-hidden" data-gr-ext-installed="" data-new-gr-c-s-check-loaded="14.1175.0">
+<!-- BEGIN: Sidebar -->
+<!-- Left persistent vertical sidebar with social icons and decorative line -->
+<aside class="fixed left-0 top-0 w-20 h-screen flex flex-col items-center z-20 pointer-events-none" data-purpose="sidebar-socials">
+<!-- Top line running from top edge to the social icons -->
+<div class="w-[1px] h-[155px] bg-slate-600/50"></div>
+<!-- Social links container -->
+<div class="flex flex-col items-center space-y-4 py-3 pointer-events-auto text-slate-400">
+<!-- GitHub Icon -->
+<a aria-label="GitHub Profile" class="hover:text-purple-400 transition-colors duration-150" href="#github">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<!-- LinkedIn Icon -->
+<a aria-label="LinkedIn Profile" class="hover:text-purple-400 transition-colors duration-150" href="#linkedin">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+</svg>
+</a>
+<!-- Discord Icon -->
+<a aria-label="Discord Profile" class="hover:text-purple-400 transition-colors duration-150" href="#discord">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path>
+</svg>
+</a>
+<!-- Vertical Ellipsis -->
+<span class="text-slate-500 font-bold tracking-tighter text-sm select-none pt-0.5">...</span>
+</div>
+</aside>
+<!-- END: Sidebar -->
+<!-- BEGIN: MainContentWrapper -->
+<div class="min-h-screen flex flex-col pl-20 sm:pl-28 pr-6 sm:pr-14 pt-8 pb-16">
+<!-- BEGIN: TopHeaderNavigation -->
+<header class="w-full flex items-center justify-between pb-12" data-purpose="top-navigation">
+<!-- Logo / Monogram -->
+<a class="text-sm tracking-wide text-slate-300 hover:text-white font-mono font-medium" href="#">
+        &lt; Near &gt;
+      </a>
+<!-- Primary Navigation Links -->
+<nav class="flex items-center space-x-6 sm:space-x-8 text-xs font-mono text-slate-400" data-purpose="primary-navigation">
+<a class="hover:text-slate-200 transition-colors duration-150" href="#home">home</a>
+<a class="hover:text-slate-200 transition-colors duration-150" href="#about">about</a>
+<a class="hover:text-slate-200 transition-colors duration-150" href="#projects">projects</a>
+<a class="hover:text-slate-200 transition-colors duration-150" href="#contacts">contacts</a>
+</nav>
+</header>
+<!-- END: TopHeaderNavigation -->
+<!-- BEGIN: HeroSection -->
+<main class="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center pt-16 sm:pt-20" data-purpose="hero-content">
+<div>
+<!-- Monospace Code Header -->
+<h1 class="text-sm font-semibold text-slate-200 mb-6 font-mono tracking-wide">
+        // Near
+      </h1>
+<!-- Developer & Creator Title with Syntax Highlighting -->
+<p class="text-xs sm:text-sm font-mono text-slate-300 leading-relaxed tracking-normal max-w-2xl mb-8">
+<span class="text-slate-100 font-medium">is a</span>
+<span class="text-purple-400 font-medium">multimedia artist</span>,
+        <span class="text-purple-400 font-medium">video editor</span>,
+        <span class="text-slate-100 font-medium">and an aspiring</span>
+<span class="text-purple-400 font-medium">developer</span>.
+      </p>
+<!-- Quotation Card -->
+<div class="mb-14 max-w-[340px]">
+<div class="quote-box pt-6 pb-5 px-6 rounded-none">
+<!-- Quotation mark icon embedded on the border -->
+<span class="quote-symbol select-none">“</span>
+<p class="text-[11px] text-slate-300 font-mono tracking-tight leading-relaxed">
+            The world is cruel, but also beautiful.
+          </p>
+</div>
+</div>
+<!-- Action / Exploration Links -->
+<div class="flex items-center space-x-6 text-[11px] font-mono text-slate-400" data-purpose="action-links">
+<a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#projects">
+          view projects
+        </a>
+<a class="hover:text-purple-300 transition-colors duration-150 underline decoration-slate-600 underline-offset-4 hover:decoration-purple-400" href="#contacts">
+          contact me
+        </a>
+</div>
+</div>
+<div class="w-full flex items-center justify-center">
+<!-- STITCH_THREEJS_START:ANIMATION_5 class="w-full h-[460px] bg-transparent" -->
+<div class="w-full h-[460px] bg-transparent" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_5" style="width:100%;height:100%"><canvas width="536" height="460" style="display: block; width: 536px; height: 460px;"></canvas></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_5');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  // Minecraft-style 3D Blocky Character that follows cursor movement
+const width = container.clientWidth || 480;
+const height = container.clientHeight || 480;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
+camera.position.set(0, 0.4, 5.2);
+
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+renderer.setSize(width, height);
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setClearColor(0x000000, 0);
+container.appendChild(renderer.domElement);
+
+// Lighting matching dark + purple portfolio theme
+const ambientLight = new THREE.AmbientLight(0xffffff, 0.75);
+scene.add(ambientLight);
+
+const dirLight = new THREE.DirectionalLight(0xffffff, 0.9);
+dirLight.position.set(4, 6, 5);
+scene.add(dirLight);
+
+const purpleLight = new THREE.PointLight(0xa855f7, 2.2, 12);
+purpleLight.position.set(-2.5, 1.5, 3);
+scene.add(purpleLight);
+
+// Root group for idle float & overall orientation
+const characterGroup = new THREE.Group();
+scene.add(characterGroup);
+
+// Materials (Minecraft-style flat/blocky)
+const skinMat = new THREE.MeshLambertMaterial({ color: 0x1e2028 }); // Dark obsidian skin
+const hairMat = new THREE.MeshLambertMaterial({ color: 0x111318 });
+const eyeMat = new THREE.MeshBasicMaterial({ color: 0xc084fc }); // Glowing purple eyes
+const eyeWhiteMat = new THREE.MeshBasicMaterial({ color: 0xf3e8ff });
+const shirtMat = new THREE.MeshLambertMaterial({ color: 0x2a2d3a });
+const accentMat = new THREE.MeshLambertMaterial({ color: 0xa855f7 }); // Purple hoodie/tie accent
+const pantsMat = new THREE.MeshLambertMaterial({ color: 0x171923 });
+
+// Head Group (rotates more strongly toward cursor)
+const headGroup = new THREE.Group();
+headGroup.position.set(0, 1.05, 0);
+characterGroup.add(headGroup);
+
+const headGeo = new THREE.BoxGeometry(1.0, 1.0, 1.0);
+const headMesh = new THREE.Mesh(headGeo, skinMat);
+headGroup.add(headMesh);
+
+// Hair / Hood top
+const hairTopGeo = new THREE.BoxGeometry(1.06, 0.22, 1.06);
+const hairTop = new THREE.Mesh(hairTopGeo, hairMat);
+hairTop.position.set(0, 0.44, 0);
+headGroup.add(hairTop);
+
+// Eyes (Minecraft 2-pixel style)
+const eyeGeo = new THREE.BoxGeometry(0.18, 0.12, 0.05);
+const leftEye = new THREE.Mesh(eyeGeo, eyeMat);
+leftEye.position.set(-0.22, 0.04, 0.51);
+headGroup.add(leftEye);
+
+const rightEye = new THREE.Mesh(eyeGeo, eyeMat);
+rightEye.position.set(0.22, 0.04, 0.51);
+headGroup.add(rightEye);
+
+const pupilGeo = new THREE.BoxGeometry(0.08, 0.08, 0.06);
+const leftPupil = new THREE.Mesh(pupilGeo, eyeWhiteMat);
+leftPupil.position.set(-0.22, 0.04, 0.52);
+headGroup.add(leftPupil);
+
+const rightPupil = new THREE.Mesh(pupilGeo, eyeWhiteMat);
+rightPupil.position.set(0.22, 0.04, 0.52);
+headGroup.add(rightPupil);
+
+// Torso
+const torsoGeo = new THREE.BoxGeometry(1.0, 1.25, 0.55);
+const torso = new THREE.Mesh(torsoGeo, shirtMat);
+torso.position.set(0, -0.08, 0);
+characterGroup.add(torso);
+
+// Purple chest accent stripe
+const stripeGeo = new THREE.BoxGeometry(0.22, 0.85, 0.57);
+const stripe = new THREE.Mesh(stripeGeo, accentMat);
+stripe.position.set(0, -0.05, 0);
+characterGroup.add(stripe);
+
+// Arms
+const armGeo = new THREE.BoxGeometry(0.42, 1.15, 0.45);
+const leftArm = new THREE.Mesh(armGeo, skinMat);
+leftArm.position.set(-0.76, -0.08, 0);
+characterGroup.add(leftArm);
+
+const rightArm = new THREE.Mesh(armGeo, skinMat);
+rightArm.position.set(0.76, -0.08, 0);
+characterGroup.add(rightArm);
+
+// Legs
+const legGeo = new THREE.BoxGeometry(0.45, 1.1, 0.48);
+const leftLeg = new THREE.Mesh(legGeo, pantsMat);
+leftLeg.position.set(-0.26, -1.28, 0);
+characterGroup.add(leftLeg);
+
+const rightLeg = new THREE.Mesh(legGeo, pantsMat);
+rightLeg.position.set(0.26, -1.28, 0);
+characterGroup.add(rightLeg);
+
+// Floating Minecraft-style Ender/Pixel particles around character
+const particlesGroup = new THREE.Group();
+scene.add(particlesGroup);
+const particleGeo = new THREE.BoxGeometry(0.09, 0.09, 0.09);
+const particles = [];
+for (let i = 0; i < 14; i++) {
+  const p = new THREE.Mesh(particleGeo, i % 2 === 0 ? accentMat : eyeWhiteMat);
+  const angle = (i / 14) * Math.PI * 2;
+  const radius = 1.6 + Math.random() * 0.8;
+  p.position.set(
+    Math.cos(angle) * radius,
+    (Math.random() - 0.5) * 2.6,
+    Math.sin(angle) * radius * 0.6
+  );
+  p.userData = {
+    speed: 0.4 + Math.random() * 0.6,
+    offset: Math.random() * Math.PI * 2,
+    baseY: p.position.y
+  };
+  particlesGroup.add(p);
+  particles.push(p);
+}
+
+// Mouse tracking state
+let targetMouseX = 0;
+let targetMouseY = 0;
+let currentMouseX = 0;
+let currentMouseY = 0;
+
+function onMouseMove(e) {
+  targetMouseX = (e.clientX / window.innerWidth) * 2 - 1;
+  targetMouseY = -(e.clientY / window.innerHeight) * 2 + 1;
+}
+window.addEventListener('mousemove', onMouseMove);
+
+function onResize() {
+  const w = container.clientWidth || 480;
+  const h = container.clientHeight || 480;
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+  renderer.setSize(w, h);
+}
+window.addEventListener('resize', onResize);
+
+// Animation loop
+let animationFrameId;
+const clock = new THREE.Clock();
+
+function animate() {
+  animationFrameId = requestAnimationFrame(animate);
+  const t = clock.getElapsedTime();
+
+  // Smooth cursor interpolation
+  currentMouseX += (targetMouseX - currentMouseX) * 0.08;
+  currentMouseY += (targetMouseY - currentMouseY) * 0.08;
+
+  // Head follows cursor closely
+  headGroup.rotation.y = currentMouseX * 0.55;
+  headGroup.rotation.x = -currentMouseY * 0.35;
+
+  // Body follows cursor more subtly
+  characterGroup.rotation.y = currentMouseX * 0.25;
+  characterGroup.rotation.x = -currentMouseY * 0.1;
+
+  // Gentle idle float
+  characterGroup.position.y = Math.sin(t * 1.6) * 0.12;
+  leftArm.rotation.x = Math.sin(t * 1.6) * 0.08;
+  rightArm.rotation.x = -Math.sin(t * 1.6) * 0.08;
+
+  // Animate pixel particles
+  particlesGroup.rotation.y = t * 0.15;
+  particles.forEach((p) => {
+    p.position.y = p.userData.baseY + Math.sin(t * p.userData.speed + p.userData.offset) * 0.25;
+    p.rotation.x = t * 0.5;
+    p.rotation.y = t * 0.5;
+  });
+
+  renderer.render(scene, camera);
+}
+
+animate();
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_5 -->
+</div>
+</main><section class="mt-24 sm:mt-32 w-full" data-purpose="featured-videos"><h2 class="text-sm font-semibold text-slate-200 mb-8 font-mono tracking-wide">// featured_videos</h2><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>01</span><span>02:14</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">amv_01_eclipse.mp4</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>02</span><span>01:48</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">vfx_glitch_study.mov</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>03</span><span>03:05</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">cyberpunk_edit_v2.mp4</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>04</span><span>00:52</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">motion_type_loop.mp4</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>05</span><span>04:20</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">tokyo_night_reel.mov</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>06</span><span>01:33</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">shader_audio_react.mp4</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>07</span><span>02:47</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">noir_cut_trailer.mp4</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>08</span><span>01:15</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">3d_camera_track.mov</span></div></div><div class="group relative aspect-video bg-[#161a23]/80 border border-slate-700/50 hover:border-purple-400/60 transition-colors duration-200 flex flex-col justify-between p-4 cursor-pointer overflow-hidden"><div class="relative z-10 flex items-center justify-between text-[10px] font-mono text-slate-500"><span>09</span><span>03:38</span></div><div class="absolute inset-0 flex items-center justify-center"><div class="w-10 h-10 border border-slate-600/60 group-hover:border-purple-400/80 bg-[#12151c]/80 flex items-center justify-center transition-colors duration-200"><svg class="w-3.5 h-3.5 text-slate-300 group-hover:text-purple-300 fill-current ml-0.5 transition-colors duration-200" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></div></div><div class="relative z-10 flex items-center justify-between"><span class="text-xs font-mono text-slate-300 group-hover:text-purple-300 transition-colors duration-200 truncate">showreel_2025_final.mp4</span></div></div></div></section>
+<!-- END: HeroSection -->
+</div>
+<!-- END: MainContentWrapper -->
+<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration>
+
+<div class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-[#161a23]/90 backdrop-blur-sm border border-[#272b36] px-3.5 py-2 text-xs font-mono text-gray-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg><span>Made by <span class="text-white font-medium">&lt; <span class="text-[#c084fc]">Near</span> &gt;</span></span></div></body></html>

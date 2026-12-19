@@ -1,3 +1,4 @@
+
 // =========================================
 // VIDEO EDITING PROJECTS PAGINATION
 // =========================================
@@ -43,9 +44,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // VIDEO CARDS
     // =====================================
 
-    const videos = Array.from(
-        grid.querySelectorAll(":scope > div")
-    );
+    // Select ALL direct child elements.
+    // This includes both <a> and <div> cards.
+    const videos = Array.from(grid.children);
+
+    // Stop if there are no video cards
+    if (videos.length === 0) {
+        pagination.hidden = true;
+        return;
+    }
 
     // =====================================
     // PAGINATION SETTINGS
@@ -53,9 +60,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const itemsPerPage = 3;
 
-    const totalPages = Math.max(
-        1,
-        Math.ceil(videos.length / itemsPerPage)
+    const totalPages = Math.ceil(
+        videos.length / itemsPerPage
     );
 
     let currentPage = 1;
@@ -72,29 +78,38 @@ document.addEventListener("DOMContentLoaded", () => {
             Math.min(page, totalPages)
         );
 
-        const startIndex = (currentPage - 1) * itemsPerPage;
-        const endIndex = startIndex + itemsPerPage;
+        const startIndex =
+            (currentPage - 1) * itemsPerPage;
 
-        // Show or hide video cards
+        const endIndex =
+            startIndex + itemsPerPage;
+
+        // Show only the videos belonging to this page
         videos.forEach((video, index) => {
 
             const isVisible =
                 index >= startIndex &&
                 index < endIndex;
 
-            video.classList.toggle(
-                "pagination-hidden",
-                !isVisible
+            // Hide videos outside the current page
+            video.style.display = isVisible ? "" : "none";
+
+            video.setAttribute(
+                "aria-hidden",
+                String(!isVisible)
             );
 
         });
 
         // Update navigation button states
         prevButton.disabled = currentPage === 1;
-        nextButton.disabled = currentPage === totalPages;
+
+        nextButton.disabled =
+            currentPage === totalPages;
 
         // Update page numbers
         renderPageNumbers();
+
     }
 
     // =====================================
@@ -107,12 +122,18 @@ document.addEventListener("DOMContentLoaded", () => {
         pageNumbers.replaceChildren();
 
         // Generate one button for each page
-        for (let page = 1; page <= totalPages; page++) {
+        for (
+            let page = 1;
+            page <= totalPages;
+            page++
+        ) {
 
             const button = document.createElement("button");
 
             button.type = "button";
+
             button.textContent = page;
+
             button.className = "pagination-btn";
 
             button.setAttribute(
@@ -140,7 +161,9 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
             pageNumbers.appendChild(button);
+
         }
+
     }
 
     // =====================================
@@ -149,7 +172,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     prevButton.addEventListener("click", () => {
 
-        showPage(currentPage - 1);
+        if (currentPage > 1) {
+            showPage(currentPage - 1);
+        }
 
     });
 
@@ -159,7 +184,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     nextButton.addEventListener("click", () => {
 
-        showPage(currentPage + 1);
+        if (currentPage < totalPages) {
+            showPage(currentPage + 1);
+        }
 
     });
 
